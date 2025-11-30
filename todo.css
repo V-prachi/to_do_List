@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  
+}
+
+.container{
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 2px solid #000000;
+  gap: 10px;
+  padding: 15px;
+  margin: 15px;
+  background-color: #e2fdff;
+}
+.head{
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 25px;
+  font-family:"Figtree", sans-serif;
+  letter-spacing: 2px;
+}
+.input-add{
+  display:flex;
+  justify-content: center;
+  column-gap: 5px;
+}
+input{
+  width: 300px;
+  height: 35px;
+  cursor: pointer;
+  font-size: 20px;
+  border: none;
+
+}
+.addbtn{
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  width: 50px;
+  font-size: 16px;
+  color: white;
+  background-color: green;
+  border: none;
+  
+}
+
+.list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+    text-align: center;
+}
+
+li{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: auto;
+  height: 35px;
+  border: 1px solid rgb(205, 197, 197);
+  color: rgb(25, 7, 189);
+  list-style-type: none;
+  transition: background-color,1.5s;
+  word-break: normal;
+  font-weight: 500;
+  font-size: 20px;
+  flex-wrap: wrap;
+}
+li:hover{
+  background-color: #ade8f4;
+}
+
+/* //create in js */
+
+.remove{
+  font-size: 16px;
+  color: red;
+}
+.edit{
+  font-size: 16px;
+  color: green;
+  margin-right: 12px;
+  cursor: pointer;
+}
+.classbox{
+  
+  display: flex;
+  justify-content: end;
+  gap: 15px;
+  cursor: pointer;
+
+}
